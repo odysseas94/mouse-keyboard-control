@@ -1,10 +1,8 @@
-import tkinter as tk
-
 import random
 import time
 import threading
 import pyautogui
-
+import tkinter as tk
 class AutoRefreshApp:
     def __init__(self, root):
         self.root = root
